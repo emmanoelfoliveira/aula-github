@@ -32,7 +32,7 @@ const Calculadora = {
    */
   subtracao: function (a, b) {
     //   throw new Error('Não implementado: feat/operacao-subtracao');
-  
+   return a - b;
   },
 
   /**
