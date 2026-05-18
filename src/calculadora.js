@@ -81,7 +81,7 @@ const Calculadora = {
    */
   inverterSinal: function (a) {
     //   throw new Error('Não implementado: feat/inverter-sinal');
-  
+  return -a;
   },
 
   /**
