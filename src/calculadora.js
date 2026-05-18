@@ -69,7 +69,7 @@ const Calculadora = {
    */
   porcentagem: function (a) {
     //   throw new Error('Não implementado: feat/porcentagem');
-  
+  return a / 100;
   },
 
   /**
