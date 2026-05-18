@@ -44,7 +44,7 @@ const Calculadora = {
    */
   multiplicacao: function (a, b) {
     //   throw new Error('Não implementado: feat/operacao-multiplicacao');
-   
+   return a * b;
   },
 
   /**
