@@ -57,7 +57,7 @@ const Calculadora = {
    */
   divisao: function (a, b) {
     //   throw new Error('Não implementado: feat/operacao-divisao');
-   
+   return a / b;
   },
 
   /**
