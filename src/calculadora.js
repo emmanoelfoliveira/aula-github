@@ -11,7 +11,6 @@
 // ============================================================
 
 const Calculadora = {
-
   /**
    * feat/operacao-soma
    * Retorna a soma de dois números.
@@ -19,8 +18,9 @@ const Calculadora = {
    * @param {number} b
    * @returns {number}
    */
-  soma: function(a, b) {
-    throw new Error('Não implementado: feat/operacao-soma');
+  soma: function (a, b) {
+    //   throw new Error('Não implementado: feat/operacao-soma');
+    return a + b;
   },
 
   /**
@@ -30,8 +30,9 @@ const Calculadora = {
    * @param {number} b
    * @returns {number}
    */
-  subtracao: function(a, b) {
-    throw new Error('Não implementado: feat/operacao-subtracao');
+  subtracao: function (a, b) {
+    //   throw new Error('Não implementado: feat/operacao-subtracao');
+   return a - b;
   },
 
   /**
@@ -41,8 +42,9 @@ const Calculadora = {
    * @param {number} b
    * @returns {number}
    */
-  multiplicacao: function(a, b) {
-    throw new Error('Não implementado: feat/operacao-multiplicacao');
+  multiplicacao: function (a, b) {
+    //   throw new Error('Não implementado: feat/operacao-multiplicacao');
+   return a * b;
   },
 
   /**
@@ -53,8 +55,9 @@ const Calculadora = {
    * @param {number} b
    * @returns {number}
    */
-  divisao: function(a, b) {
-    throw new Error('Não implementado: feat/operacao-divisao');
+  divisao: function (a, b) {
+    //   throw new Error('Não implementado: feat/operacao-divisao');
+   return a / b;
   },
 
   /**
@@ -64,8 +67,9 @@ const Calculadora = {
    * @param {number} a
    * @returns {number}
    */
-  porcentagem: function(a) {
-    throw new Error('Não implementado: feat/porcentagem');
+  porcentagem: function (a) {
+    //   throw new Error('Não implementado: feat/porcentagem');
+  return a / 100;
   },
 
   /**
@@ -75,8 +79,9 @@ const Calculadora = {
    * @param {number} a
    * @returns {number}
    */
-  inverterSinal: function(a) {
-    throw new Error('Não implementado: feat/inverter-sinal');
+  inverterSinal: function (a) {
+    //   throw new Error('Não implementado: feat/inverter-sinal');
+  return -a;
   },
 
   /**
@@ -84,8 +89,9 @@ const Calculadora = {
    * Retorna o estado inicial da calculadora (tudo zerado).
    * @returns {object} estado zerado
    */
-  limpar: function() {
-    throw new Error('Não implementado: feat/limpar-ce-c');
+  limpar: function () {
+    //   throw new Error('Não implementado: feat/limpar-ce-c');
+    return { display: '0', operando1: 0, operando2: 0, operacao: null };  
   },
 
   /**
@@ -95,13 +101,12 @@ const Calculadora = {
    * @param {string} displayAtual
    * @returns {string}
    */
-  limparEntrada: function(displayAtual) {
-    throw new Error('Não implementado: feat/limpar-ce-c');
-  },
-
+  limparEntrada: function (displayAtual) {
+    //   throw new Error('Não implementado: feat/limpar-ce-c');
+   
 };
 
 // Exporta para os testes Jest (Node.js)
-if (typeof module !== 'undefined' && module.exports) {
+if (typeof module !== "undefined" && module.exports) {
   module.exports = Calculadora;
 }
