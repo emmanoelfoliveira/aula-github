@@ -91,7 +91,7 @@ const Calculadora = {
    */
   limpar: function () {
     //   throw new Error('Não implementado: feat/limpar-ce-c');
-   
+    return { display: '0', operando1: 0, operando2: 0, operacao: null };  
   },
 
   /**
